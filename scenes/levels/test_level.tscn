@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://27wfxh56l7bd" path="res://assets/levels/bg_green.png" id="1_jbqir"]
 [ext_resource type="Texture2D" uid="uid://cly243kit8etm" path="res://assets/levels/terrain_tileset.png" id="2_yautc"]
 [ext_resource type="PackedScene" uid="uid://dopwhcmqdgi8d" path="res://scenes/characters/player.tscn" id="3_fr1um"]
-[ext_resource type="Script" uid="uid://cdig4sa5f1btg" path="res://scripts/characters/Player.cs" id="4_v45ci"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fr1um"]
 texture = ExtResource("2_yautc")
@@ -314,4 +313,3 @@ tile_set = SubResource("TileSet_v45ci")
 position = Vector2(25, 196)
 collision_layer = 2
 collision_mask = 13
-script = ExtResource("4_v45ci")
