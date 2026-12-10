@@ -10,7 +10,7 @@ public class Jump : State
         ((Player)_state_machine).PlayAnimation("jump");
 
         Vector2 velocity = ((Player)_state_machine).Velocity;
-        velocity.Y += ((Player)_state_machine).JumpVelocity;
+        velocity.Y = ((Player)_state_machine).JumpVelocity;
         ((Player)_state_machine).Velocity = velocity;
     }
 
@@ -48,7 +48,14 @@ public class Jump : State
 
         ((Player)_state_machine).Velocity = velocity;
 
-        //Handle Fall
+        // Handle DoubleJump
+        if (Input.IsActionJustPressed("jump"))
+        {
+            _state_machine.TransitionTo(new DoubleJump());
+            return;
+        }
+
+        // Handle Fall
         if (velocity.Y >= 0)
         {
             _state_machine.TransitionTo(new Fall());

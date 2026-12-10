@@ -43,5 +43,12 @@ public class Fall : State
         }
 
         ((Player)_state_machine).Velocity = velocity;
+
+        // Handle DoubleJump
+        if (Input.IsActionJustPressed("jump"))
+        {
+            _state_machine.TransitionTo(new DoubleJump());
+            return;
+        }
     }
 }

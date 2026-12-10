@@ -43,4 +43,10 @@ public partial class Player : CharacterBody2D, IStateMachine
 	{
 		_sprite.Play(animation);
 	}
+
+	public void OnAnimationFinished()
+	{
+		if (_sprite.Animation == "double_jump")
+			PlayAnimation("jump");
+	}
 }
