@@ -258,6 +258,8 @@ height = 24.0
 
 [node name="Player" type="CharacterBody2D" unique_id=213318933]
 texture_filter = 1
+collision_layer = 2
+collision_mask = 13
 script = ExtResource("1_kqtwu")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=550044813]

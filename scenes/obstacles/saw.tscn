@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://boafxnhwhkg6b"]
+
+[ext_resource type="Texture2D" uid="uid://fytfax0qgjux" path="res://assets/obstacles/saw.png" id="1_iiwqd"]
+[ext_resource type="Script" uid="uid://0udml3j6rdd8" path="res://scripts/obstacles/saw/Sprite.cs" id="2_wxn5r"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iiwqd"]
+radius = 19.0
+
+[node name="Area" type="Area2D" unique_id=1710690330]
+collision_layer = 4
+collision_mask = 2
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=722487421]
+texture_filter = 1
+texture = ExtResource("1_iiwqd")
+script = ExtResource("2_wxn5r")
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1973953132]
+shape = SubResource("CircleShape2D_iiwqd")
